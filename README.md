@@ -9,6 +9,20 @@ python -m pip install pygame
 python happy_new_year_2027_premium.py
 ```
 
+## Play in a browser
+
+The desktop Pygame program needs a browser build before GitHub Pages can run it.
+The `main.py` entry point and GitHub Actions workflow build and deploy that version.
+
+1. In the repository, open **Settings → Pages**.
+2. Set **Build and deployment → Source** to **GitHub Actions**.
+3. Push to `main` or run **Deploy browser app to GitHub Pages** from the **Actions** tab.
+4. Wait for the workflow to finish, then open:
+   `https://mohammed-137.github.io/Happy_NewYear-Aseena/`
+
+The first browser load may take longer while the Pygbag runtime is fetched. The
+desktop-only song file picker is unavailable in the browser.
+
 ## Background Music
 
 - **Built-in Tamil-feeling theme:** Plays a gentle, emotional **Mohanam (`D E F# A B`)** melody with expressive flute pitch glides (*meend*), soft *tanpura* drone (`D2–A2`), warm acoustic harp arpeggios, swelling strings, and starlight chimes — zero downloads required!
